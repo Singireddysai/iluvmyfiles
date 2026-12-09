@@ -1,0 +1,12 @@
+# Runtime dependencies for the API, form uploads, and the six file processors.
+fastapi>=0.165.2,<0.166
+uvicorn>=0.34,<1
+python-multipart>=0.0.34,<1
+pypdf>=6,<7
+openpyxl>=3.1.5,<4
+xlsxwriter>=3.2,<4
+defusedxml>=0.7.1,<1
+Pillow>=11.3,<13
+faster-whisper==1.2.1
+# faster-whisper 1.2.1 passes a PyAV argument removed in PyAV 19.
+av>=11,<19

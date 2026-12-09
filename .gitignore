@@ -1,0 +1,7 @@
+# Keep dependencies, generated files, and private local job data out of source control.
+.venv/
+__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+data/
